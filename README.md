@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Hafeela Fathima 👋
 
-<!--
-**Hafeela-Fathima/Hafeela-Fathima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Information Technology Student  
+💻 Interested in Software Development and Web Development
 
-Here are some ideas to get you started:
+### About Me
+- I'm an IT student passionate about building practical software applications.
+- I enjoy developing web applications and solving real-world problems.
+- Currently improving my skills in frontend and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- **Languages:** JavaScript, HTML, CSS
+- **Frontend:** React, Vite
+- **Backend & Database:** Supabase, PostgreSQL
+- **Tools:** Git, GitHub, VS Code, Playwright
+
+### Featured Projects
+- **Clothify** – Shop billing and inventory management application.
+- **GrowSpace** – Personal growth and life-planning application.
+
+### Connect With Me
+- LinkedIn: https://linkedin.com/in/hafeela-fathima
+- GitHub: https://github.com/Hafeela-Fathima
